@@ -908,3 +908,32 @@ footer p:not(.footer-name) {
         padding: 30px 0;
     }
 }
+
+
+/* Compact project disclaimer */
+
+.project-disclaimer {
+    max-width: 680px;
+    margin-bottom: 30px;
+    padding: 13px 17px;
+    background: rgba(17, 29, 49, 0.75);
+    border: 1px solid rgba(34, 211, 238, 0.22);
+    border-left: 3px solid #22D3EE;
+    border-radius: 8px;
+}
+
+.project-disclaimer span {
+    display: block;
+    margin-bottom: 4px;
+    color: #22D3EE;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+.project-disclaimer p {
+    max-width: 640px;
+    color: #A5B4CC;
+    font-size: 11px;
+    line-height: 1.7;
+}
