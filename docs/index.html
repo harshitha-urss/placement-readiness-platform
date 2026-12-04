@@ -1,0 +1,962 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Placement Readiness Platform — a guided application for job description analysis, skill identification, interview preparation and readiness tracking.">
+    <meta name="theme-color" content="#080D19">
+
+    <title>Placement Readiness Platform | Harshitha M V</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <header class="hero" id="top">
+        <nav class="top-nav container">
+            <a href="#top" class="brand">Placement<span>Ready</span></a>
+
+            <div class="nav-links">
+                <a href="#overview">Overview</a>
+                <a href="#architecture">Architecture</a>
+                <a href="#implementation">Implementation</a>
+                <a href="#technology">Technology</a>
+            </div>
+        </nav>
+
+        <div class="hero-content container">
+            <p class="project-label">CAREER TECHNOLOGY · WEB APPLICATION</p>
+
+            <h1>Placement Readiness Platform</h1>
+
+            <p class="hero-description">
+                A guided platform for job-description analysis, interview
+                preparation and placement readiness. Transform job requirements
+                into structured preparation activities and track progress
+                through an interactive workflow.
+            </p>
+
+            <div class="hero-buttons">
+                <a
+                    href="https://placement-readiness-web-platform.netlify.app/"
+                    class="btn primary-btn"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Explore Live Application
+                </a>
+
+                <a
+                    href="https://github.com/harshitha-urss/placement-readiness-platform"
+                    class="btn secondary-btn"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    View Source Code
+                </a>
+            </div>
+
+            <div class="hero-meta">
+                <span>React</span>
+                <span>TypeScript</span>
+                <span>Rule-Based Analysis</span>
+                <span>Vite</span>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- OVERVIEW -->
+    <section id="overview">
+        <div class="container">
+            <p class="section-label">01 / PROJECT OVERVIEW</p>
+
+            <h2>Turning Job Requirements into Preparation Strategies</h2>
+
+            <p class="section-description">
+                Preparing for placements requires more than reading a job
+                description. Candidates need to identify the skills expected
+                for a role, understand potential interview stages and organise
+                their preparation into manageable activities.
+            </p>
+
+            <p class="section-description">
+                The Placement Readiness Platform brings these activities
+                together through a guided workflow. Its job-analysis module
+                accepts company, role and job-description information, identifies
+                relevant skills through predefined keyword matching, and
+                produces structured interview-preparation resources.
+            </p>
+
+            <div class="overview-grid">
+                <article class="overview-card">
+                    <span class="card-index">01</span>
+                    <h3>Analyse</h3>
+                    <p>Identify role-related skills from a supplied job description.</p>
+                </article>
+
+                <article class="overview-card">
+                    <span class="card-index">02</span>
+                    <h3>Organise</h3>
+                    <p>Group identified skills and map potential interview stages.</p>
+                </article>
+
+                <article class="overview-card">
+                    <span class="card-index">03</span>
+                    <h3>Prepare</h3>
+                    <p>Generate a structured preparation plan and interview questions.</p>
+                </article>
+
+                <article class="overview-card">
+                    <span class="card-index">04</span>
+                    <h3>Track</h3>
+                    <p>Monitor skill confidence and preserve previous analyses.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PROBLEM STATEMENT -->
+    <section class="section-alt" id="problem">
+        <div class="container">
+            <p class="section-label">02 / PROBLEM STATEMENT</p>
+
+            <h2>The Challenge of Placement Preparation</h2>
+
+            <p class="section-description">
+                Students often have to translate lengthy job descriptions
+                into concrete preparation tasks without a clear structure.
+                This creates several challenges.
+            </p>
+
+            <div class="problem-grid">
+                <article class="problem-card">
+                    <span class="card-index">01</span>
+                    <h3>Skill Identification</h3>
+                    <p>
+                        Determining which technical skills and knowledge areas
+                        are relevant to a particular job role.
+                    </p>
+                </article>
+
+                <article class="problem-card">
+                    <span class="card-index">02</span>
+                    <h3>Interview Structure</h3>
+                    <p>
+                        Understanding possible interview stages and the
+                        preparation each stage may require.
+                    </p>
+                </article>
+
+                <article class="problem-card">
+                    <span class="card-index">03</span>
+                    <h3>Preparation Planning</h3>
+                    <p>
+                        Converting a broad list of requirements into a
+                        manageable preparation roadmap.
+                    </p>
+                </article>
+
+                <article class="problem-card">
+                    <span class="card-index">04</span>
+                    <h3>Progress Visibility</h3>
+                    <p>
+                        Keeping track of skills to practise, completed
+                        activities and previous job analyses.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- APPLICATION PREVIEW -->
+    <section id="application">
+        <div class="container">
+            <p class="section-label">03 / APPLICATION INTERFACE</p>
+
+            <h2>A Guided Product-Building Workspace</h2>
+
+            <p class="section-description">
+                The repository's application interface includes a seven-stage
+                workspace. It guides users through defining product scope,
+                designing data models, planning API contracts, implementation,
+                testing and deployment preparation.
+            </p>
+
+            <div class="screenshot-frame">
+                <img
+                    src="../assets/home.png"
+                    alt="Placement Readiness Platform showing its guided seven-stage product-building workspace"
+                    loading="lazy">
+            </div>
+
+            <p class="image-caption">
+                Repository screenshot — Define Your Product Scope, Step 1 of 7
+            </p>
+
+            <div class="interface-details">
+                <article>
+                    <h3>Stage Navigation</h3>
+                    <p>
+                        Navigate between the seven product-building stages
+                        through a structured progress interface.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Prompt Workspace</h3>
+                    <p>
+                        Work with reusable prompts, copied instructions and
+                        user-provided outputs.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Proof Checklist</h3>
+                    <p>
+                        Track manual validation activities through a
+                        checklist associated with the workflow.
+                    </p>
+                </article>
+            </div>
+
+            <a
+                href="https://placement-readiness-web-platform.netlify.app/"
+                class="btn primary-btn"
+                target="_blank"
+                rel="noopener noreferrer">
+                Visit the Live Application
+            </a>
+        </div>
+    </section>
+
+
+    <!-- JOB DESCRIPTION ANALYSIS -->
+    <section class="section-alt" id="analysis">
+        <div class="container">
+            <p class="section-label">04 / JOB DESCRIPTION ANALYSIS</p>
+
+            <h2>From Job Description to Skill Breakdown</h2>
+
+            <p class="section-description">
+                The placement-analysis module uses a predefined skill
+                dictionary and keyword-matching logic to identify relevant
+                skills in user-provided job descriptions.
+            </p>
+
+            <div class="analysis-layout">
+                <div class="analysis-copy">
+                    <h3>Input Information</h3>
+
+                    <p>
+                        The analysis accepts three main inputs:
+                    </p>
+
+                    <ul class="detail-list">
+                        <li>Company name</li>
+                        <li>Target job role</li>
+                        <li>Pasted job description</li>
+                    </ul>
+
+                    <h3>Skill Identification</h3>
+
+                    <p>
+                        The application checks the job-description text
+                        against predefined skill keywords and groups the
+                        matching skills into relevant categories.
+                    </p>
+
+                    <h3>Classification Method</h3>
+
+                    <p>
+                        This is a rule-based keyword-matching approach.
+                        It does not currently use a trained NLP model or
+                        an LLM-based extraction pipeline.
+                    </p>
+                </div>
+
+                <div class="category-panel">
+                    <p class="panel-label">SKILL CATEGORIES</p>
+
+                    <div class="category-item">
+                        <span>01</span>
+                        <div>
+                            <h4>Core Computer Science</h4>
+                            <p>Core CS concepts</p>
+                        </div>
+                    </div>
+
+                    <div class="category-item">
+                        <span>02</span>
+                        <div>
+                            <h4>Programming Languages</h4>
+                            <p>Language-related skills</p>
+                        </div>
+                    </div>
+
+                    <div class="category-item">
+                        <span>03</span>
+                        <div>
+                            <h4>Web Technologies</h4>
+                            <p>Web development skills</p>
+                        </div>
+                    </div>
+
+                    <div class="category-item">
+                        <span>04</span>
+                        <div>
+                            <h4>Data</h4>
+                            <p>Data-related skills</p>
+                        </div>
+                    </div>
+
+                    <div class="category-item">
+                        <span>05</span>
+                        <div>
+                            <h4>Cloud and DevOps</h4>
+                            <p>Infrastructure and deployment skills</p>
+                        </div>
+                    </div>
+
+                    <div class="category-item">
+                        <span>06</span>
+                        <div>
+                            <h4>Testing</h4>
+                            <p>Software testing skills</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- COMPANY INTELLIGENCE -->
+    <section id="company-analysis">
+        <div class="container">
+            <p class="section-label">05 / COMPANY AND INTERVIEW LOGIC</p>
+
+            <h2>Heuristic-Based Interview Round Mapping</h2>
+
+            <p class="section-description">
+                The application uses predefined company-name matching
+                and heuristic classification to infer a company type.
+                The inferred category is then used to select an
+                interview-round structure.
+            </p>
+
+            <div class="classification-grid">
+                <article class="classification-card">
+                    <span class="card-index">01</span>
+                    <h3>Company Identification</h3>
+                    <p>
+                        The supplied company name is checked against
+                        predefined company-name rules.
+                    </p>
+                </article>
+
+                <article class="classification-card">
+                    <span class="card-index">02</span>
+                    <h3>Company-Type Inference</h3>
+                    <p>
+                        The heuristic logic classifies the company
+                        into an Enterprise or Startup category.
+                    </p>
+                </article>
+
+                <article class="classification-card">
+                    <span class="card-index">03</span>
+                    <h3>Round Mapping</h3>
+                    <p>
+                        The inferred company type determines the
+                        corresponding interview-round suggestions.
+                    </p>
+                </article>
+            </div>
+
+            <p class="technical-note">
+                Company classification is heuristic-based and uses
+                predefined matching rules; it is not live company research
+                or an externally verified hiring-process lookup.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- PREPARATION PLAN -->
+    <section class="section-alt" id="preparation">
+        <div class="container">
+            <p class="section-label">06 / PREPARATION WORKFLOW</p>
+
+            <h2>Structured Interview Preparation</h2>
+
+            <p class="section-description">
+                Following job-description analysis, the application
+                assembles preparation resources based on the identified
+                skills and inferred interview structure.
+            </p>
+
+            <div class="preparation-grid">
+                <article class="preparation-card">
+                    <span class="card-index">01</span>
+                    <h3>Preparation Checklist</h3>
+                    <p>
+                        A structured list of preparation activities
+                        to help organise the identified requirements.
+                    </p>
+                </article>
+
+                <article class="preparation-card">
+                    <span class="card-index">02</span>
+                    <h3>Seven-Day Study Plan</h3>
+                    <p>
+                        A seven-day roadmap that breaks preparation
+                        into a more manageable sequence.
+                    </p>
+                </article>
+
+                <article class="preparation-card">
+                    <span class="card-index">03</span>
+                    <h3>Interview Questions</h3>
+                    <p>
+                        A set of preparation questions associated
+                        with the analysis workflow.
+                    </p>
+                </article>
+
+                <article class="preparation-card">
+                    <span class="card-index">04</span>
+                    <h3>Copy and Export</h3>
+                    <p>
+                        Copy preparation materials or download a
+                        combined text report of the analysis.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- READINESS SCORING -->
+    <section id="readiness">
+        <div class="container">
+            <p class="section-label">07 / READINESS TRACKING</p>
+
+            <h2>Readiness Scoring and Skill Confidence</h2>
+
+            <p class="section-description">
+                The application calculates a deterministic readiness
+                score using predefined criteria. Users can also classify
+                identified skills according to their confidence level.
+            </p>
+
+            <div class="scoring-layout">
+                <div class="scoring-intro">
+                    <h3>A Rule-Based Scoring Model</h3>
+
+                    <p>
+                        The score starts at 35 points and increases
+                        according to the analysis inputs and identified
+                        skill categories.
+                    </p>
+
+                    <p>
+                        Its maximum value is capped at 100. The model
+                        provides a simple progress indicator rather
+                        than a validated prediction of hiring success.
+                    </p>
+                </div>
+
+                <div class="score-breakdown">
+                    <div class="score-row">
+                        <span>Starting score</span>
+                        <strong>35 points</strong>
+                    </div>
+
+                    <div class="score-row">
+                        <span>Identified skill categories</span>
+                        <strong>Up to +30</strong>
+                    </div>
+
+                    <div class="score-row">
+                        <span>Company provided</span>
+                        <strong>+10</strong>
+                    </div>
+
+                    <div class="score-row">
+                        <span>Role provided</span>
+                        <strong>+10</strong>
+                    </div>
+
+                    <div class="score-row">
+                        <span>JD longer than 800 characters</span>
+                        <strong>+10</strong>
+                    </div>
+
+                    <div class="score-total">
+                        <span>Maximum score</span>
+                        <strong>100</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="confidence-grid">
+                <article class="confidence-card">
+                    <h3>Know</h3>
+                    <p>
+                        Mark a skill as already known and track
+                        confidence in that area.
+                    </p>
+                </article>
+
+                <article class="confidence-card">
+                    <h3>Need Practice</h3>
+                    <p>
+                        Identify skills that need additional preparation
+                        and update the readiness calculation.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PERSISTENCE -->
+    <section class="section-alt" id="persistence">
+        <div class="container">
+            <p class="section-label">08 / DATA PERSISTENCE</p>
+
+            <h2>Analysis History and Exportable Results</h2>
+
+            <p class="section-description">
+                Browser-based persistence allows users to revisit
+                previous analyses and retain their skill-confidence
+                preferences.
+            </p>
+
+            <div class="persistence-grid">
+                <article class="persistence-card">
+                    <span class="card-index">01</span>
+                    <h3>Analysis History</h3>
+                    <p>
+                        Previous job-description analyses are stored
+                        in browser localStorage.
+                    </p>
+                </article>
+
+                <article class="persistence-card">
+                    <span class="card-index">02</span>
+                    <h3>Saved Preferences</h3>
+                    <p>
+                        Skill-confidence selections are retained
+                        for individual analyses.
+                    </p>
+                </article>
+
+                <article class="persistence-card">
+                    <span class="card-index">03</span>
+                    <h3>Text Report Export</h3>
+                    <p>
+                        Export a combined text report containing
+                        analysis and preparation information.
+                    </p>
+                </article>
+
+                <article class="persistence-card">
+                    <span class="card-index">04</span>
+                    <h3>Reusable Preparation Material</h3>
+                    <p>
+                        Copy checklists, preparation plans and
+                        interview questions for further use.
+                    </p>
+                </article>
+            </div>
+
+            <p class="technical-note">
+                Persistence is browser-local. The inspected implementation
+                does not establish a central user account or cloud database.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- ARCHITECTURE -->
+    <section id="architecture">
+        <div class="container">
+            <p class="section-label">09 / SYSTEM ARCHITECTURE</p>
+
+            <h2>Application Workflow</h2>
+
+            <p class="section-description">
+                The placement-analysis workflow connects user input,
+                predefined matching logic, preparation generation,
+                scoring and local persistence.
+            </p>
+
+            <div class="architecture-flow">
+
+                <div class="architecture-node">
+                    <span class="step-number">01</span>
+                    <h3>User Input</h3>
+                    <p>Company, role and job description</p>
+                </div>
+
+                <div class="architecture-connector"></div>
+
+                <div class="architecture-node">
+                    <span class="step-number">02</span>
+                    <h3>Keyword Matching</h3>
+                    <p>Compare JD text with predefined skill keywords</p>
+                </div>
+
+                <div class="architecture-connector"></div>
+
+                <div class="architecture-node">
+                    <span class="step-number">03</span>
+                    <h3>Skill Categorisation</h3>
+                    <p>Organise matches into six skill categories</p>
+                </div>
+
+                <div class="architecture-connector"></div>
+
+                <div class="architecture-node">
+                    <span class="step-number">04</span>
+                    <h3>Heuristic Classification</h3>
+                    <p>Infer company type and map interview rounds</p>
+                </div>
+
+                <div class="architecture-connector"></div>
+
+                <div class="architecture-node">
+                    <span class="step-number">05</span>
+                    <h3>Preparation Generation</h3>
+                    <p>Build a checklist, roadmap and questions</p>
+                </div>
+
+                <div class="architecture-connector"></div>
+
+                <div class="architecture-node">
+                    <span class="step-number">06</span>
+                    <h3>Readiness Calculation</h3>
+                    <p>Apply scoring rules and skill-confidence choices</p>
+                </div>
+
+                <div class="architecture-connector"></div>
+
+                <div class="architecture-node">
+                    <span class="step-number">07</span>
+                    <h3>History and Export</h3>
+                    <p>Save analysis locally and export text results</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- GUIDED DEVELOPMENT WORKFLOW -->
+    <section class="section-alt" id="development">
+        <div class="container">
+            <p class="section-label">10 / GUIDED DEVELOPMENT WORKSPACE</p>
+
+            <h2>A Seven-Stage Product-Building Workflow</h2>
+
+            <p class="section-description">
+                Alongside the placement-analysis functionality, the
+                application provides a guided product-building workspace.
+                It organises development activities into seven stages
+                with reusable prompts, output areas and manual progress
+                tracking.
+            </p>
+
+            <div class="development-grid">
+                <article class="development-card">
+                    <span class="step-number">01</span>
+                    <h3>Define Product Scope</h3>
+                    <p>Clarify the product purpose, target users and success criteria.</p>
+                </article>
+
+                <article class="development-card">
+                    <span class="step-number">02</span>
+                    <h3>Design the Data Model</h3>
+                    <p>Plan the application's data structures.</p>
+                </article>
+
+                <article class="development-card">
+                    <span class="step-number">03</span>
+                    <h3>Build the API Contract</h3>
+                    <p>Organise the planned API interface and requirements.</p>
+                </article>
+
+                <article class="development-card">
+                    <span class="step-number">04</span>
+                    <h3>Implement the Backend</h3>
+                    <p>Work through the backend implementation stage.</p>
+                </article>
+
+                <article class="development-card">
+                    <span class="step-number">05</span>
+                    <h3>Build the Frontend</h3>
+                    <p>Work through the frontend implementation stage.</p>
+                </article>
+
+                <article class="development-card">
+                    <span class="step-number">06</span>
+                    <h3>Test and Validate</h3>
+                    <p>Record manual checks and track validation progress.</p>
+                </article>
+
+                <article class="development-card">
+                    <span class="step-number">07</span>
+                    <h3>Deploy and Ship</h3>
+                    <p>Complete the workflow's deployment-readiness stage.</p>
+                </article>
+            </div>
+
+            <div class="workspace-details">
+                <h3>Workspace Capabilities</h3>
+
+                <ul class="detail-list">
+                    <li>Reusable prompts for each development stage</li>
+                    <li>Copy-prompt and output-workspace interactions</li>
+                    <li>Screenshot attachment and error-recording actions</li>
+                    <li>Manual proof checklist and validation tracking</li>
+                    <li>Deployment guidance after checklist completion</li>
+                </ul>
+
+                <p class="technical-note">
+                    The deployment stage is a workflow gate. It directs
+                    the user to Replit's Publish action and does not
+                    independently execute a deployment.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- TECHNOLOGY -->
+    <section id="technology">
+        <div class="container">
+            <p class="section-label">11 / TECHNOLOGY STACK</p>
+
+            <h2>Technologies and Engineering Tools</h2>
+
+            <p class="section-description">
+                The application is built around a React and TypeScript
+                frontend, using Vite for development and production builds.
+            </p>
+
+            <div class="technology-groups">
+
+                <div class="technology-group">
+                    <h3>Frontend</h3>
+                    <div class="tech">
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="technology-group">
+                    <h3>Styling and UI</h3>
+                    <div class="tech">
+                        <span>Tailwind CSS</span>
+                        <span>Radix UI</span>
+                        <span>Lucide React</span>
+                        <span>Framer Motion</span>
+                    </div>
+                </div>
+
+                <div class="technology-group">
+                    <h3>Application Libraries</h3>
+                    <div class="tech">
+                        <span>Wouter</span>
+                        <span>TanStack React Query</span>
+                        <span>React Hook Form</span>
+                        <span>Zod</span>
+                        <span>Recharts</span>
+                    </div>
+                </div>
+
+                <div class="technology-group">
+                    <h3>Build and Deployment</h3>
+                    <div class="tech">
+                        <span>Vite</span>
+                        <span>Netlify</span>
+                        <span>GitHub</span>
+                        <span>LocalStorage</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <p class="technical-note">
+                The listed libraries are declared in the project dependency
+                configuration. The showcase does not imply that every
+                dependency powers a specific feature.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- VALIDATION -->
+    <section class="section-alt" id="validation">
+        <div class="container">
+            <p class="section-label">12 / VALIDATION AND LIMITATIONS</p>
+
+            <h2>Validation Approach and Current Scope</h2>
+
+            <p class="section-description">
+                The guided workspace includes a ten-item manual validation
+                checklist covering key workflow checks, including analysis
+                inputs, skill grouping, interview mapping, score consistency,
+                history persistence, exports and console errors.
+            </p>
+
+            <div class="validation-grid">
+                <article class="validation-card">
+                    <h3>Manual Test Tracking</h3>
+                    <p>
+                        Users can record the completion status of
+                        predefined validation checks.
+                    </p>
+                </article>
+
+                <article class="validation-card">
+                    <h3>Deployment Gate</h3>
+                    <p>
+                        The deployment stage is unlocked through
+                        completion of the required checklist items.
+                    </p>
+                </article>
+            </div>
+
+            <div class="limitations">
+                <h3>Implementation Boundaries</h3>
+
+                <ul class="detail-list">
+                    <li>Skill extraction uses predefined keyword matching.</li>
+                    <li>Company-type inference uses heuristic rules.</li>
+                    <li>Readiness scoring follows a deterministic formula.</li>
+                    <li>Dashboard demonstration metrics include sample values.</li>
+                    <li>Analysis persistence is browser-based through localStorage.</li>
+                    <li>The deployment checklist is manually maintained.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FUTURE ENHANCEMENTS -->
+    <section id="future">
+        <div class="container">
+            <p class="section-label">13 / FUTURE DIRECTIONS</p>
+
+            <h2>Future Enhancements</h2>
+
+            <p class="section-description">
+                The following are potential extensions beyond the
+                implementation inspected in the repository.
+            </p>
+
+            <div class="future-grid">
+                <article class="future-card">
+                    <span class="card-index">01</span>
+                    <h3>Advanced NLP-Based JD Parsing</h3>
+                    <p>
+                        Explore semantic extraction techniques beyond
+                        predefined keyword matching.
+                    </p>
+                </article>
+
+                <article class="future-card">
+                    <span class="card-index">02</span>
+                    <h3>Resume Analysis</h3>
+                    <p>
+                        Compare resume skills with job-description
+                        requirements to identify gaps.
+                    </p>
+                </article>
+
+                <article class="future-card">
+                    <span class="card-index">03</span>
+                    <h3>Mock Interview Simulator</h3>
+                    <p>
+                        Introduce an interactive interview practice
+                        experience.
+                    </p>
+                </article>
+
+                <article class="future-card">
+                    <span class="card-index">04</span>
+                    <h3>Backend and Database</h3>
+                    <p>
+                        Extend browser-local storage with persistent
+                        server-side data management.
+                    </p>
+                </article>
+
+                <article class="future-card">
+                    <span class="card-index">05</span>
+                    <h3>User Authentication</h3>
+                    <p>
+                        Introduce individual user accounts and
+                        personalised preparation history.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PROJECT LINKS -->
+    <section class="project-links-section">
+        <div class="container">
+            <p class="section-label">14 / EXPLORE THE PROJECT</p>
+
+            <h2>Explore the Placement Readiness Platform</h2>
+
+            <p class="section-description">
+                Visit the deployed application or examine the source
+                code and implementation in the GitHub repository.
+            </p>
+
+            <div class="hero-buttons">
+                <a
+                    href="https://placement-readiness-web-platform.netlify.app/"
+                    class="btn primary-btn"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Launch Live Application
+                </a>
+
+                <a
+                    href="https://github.com/harshitha-urss/placement-readiness-platform"
+                    class="btn secondary-btn"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Explore GitHub Repository
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p class="footer-name">HARSHITHA M V</p>
+            <p>AI Engineer | Generative AI | Machine Learning | Deep Learning</p>
+            <a href="#top" class="back-to-top">Back to top</a>
+        </div>
+    </footer>
+
+</body>
+</html>
