@@ -1,0 +1,910 @@
+
+/* =========================================
+   PLACEMENT READINESS PLATFORM
+   Portfolio Project Showcase
+   ========================================= */
+
+:root {
+    --bg-main: #080D19;
+    --bg-section: #0D1525;
+    --bg-card: #111D31;
+    --bg-card-hover: #172840;
+
+    --cyan: #22D3EE;
+    --indigo: #6366F1;
+    --blue: #1428FF;
+
+    --text-main: #F8FAFC;
+    --text-muted: #A5B4CC;
+
+    --border: rgba(148, 163, 184, 0.16);
+
+    --font-main: 'Inter', sans-serif;
+    --container-width: 1100px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background: var(--bg-main);
+    color: var(--text-main);
+    font-family: var(--font-main);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.container {
+    width: min(90%, var(--container-width));
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   HERO AND NAVIGATION
+   ========================================= */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    flex-direction: column;
+    background:
+        radial-gradient(
+            ellipse at 75% 15%,
+            rgba(99, 102, 241, 0.16),
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at 15% 70%,
+            rgba(34, 211, 238, 0.09),
+            transparent 40%
+        ),
+        var(--bg-main);
+    border-bottom: 1px solid var(--border);
+}
+
+.top-nav {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+}
+
+.brand {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+}
+
+.brand span {
+    color: var(--cyan);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    color: var(--text-muted);
+    font-size: 13px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: var(--cyan);
+}
+
+.hero-content {
+    padding-top: 125px;
+    padding-bottom: 105px;
+}
+
+.project-label,
+.section-label {
+    color: var(--cyan);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    max-width: 850px;
+    margin-top: 22px;
+    font-size: clamp(40px, 6vw, 66px);
+    line-height: 1.12;
+    letter-spacing: -2.8px;
+    font-weight: 800;
+}
+
+.hero-description {
+    max-width: 760px;
+    margin-top: 25px;
+    color: var(--text-muted);
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 34px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 12px 22px;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+    border: 1px solid transparent;
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.primary-btn {
+    color: #FFFFFF;
+    background: var(--blue);
+    border-color: #FFFFFF;
+}
+
+.primary-btn:hover {
+    background: #2639FF;
+}
+
+.secondary-btn {
+    color: var(--text-main);
+    background: transparent;
+    border-color: var(--border);
+}
+
+.secondary-btn:hover {
+    border-color: var(--cyan);
+    color: var(--cyan);
+}
+
+.hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 36px;
+}
+
+.hero-meta span {
+    padding: 7px 13px;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    color: var(--text-muted);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   GENERAL SECTIONS
+   ========================================= */
+
+section {
+    padding: 95px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.section-alt {
+    background: var(--bg-section);
+}
+
+.section-label {
+    margin-bottom: 15px;
+}
+
+section h2 {
+    max-width: 800px;
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 750;
+    line-height: 1.25;
+    letter-spacing: -1.3px;
+}
+
+.section-description {
+    max-width: 790px;
+    margin-top: 20px;
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+section h3 {
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+section p {
+    overflow-wrap: break-word;
+}
+
+
+/* =========================================
+   OVERVIEW AND PROBLEM CARDS
+   ========================================= */
+
+.overview-grid,
+.problem-grid,
+.classification-grid,
+.preparation-grid,
+.persistence-grid,
+.validation-grid,
+.future-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 40px;
+}
+
+.overview-card,
+.problem-card,
+.classification-card,
+.preparation-card,
+.persistence-card,
+.validation-card,
+.future-card {
+    padding: 27px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.overview-card:hover,
+.problem-card:hover,
+.classification-card:hover,
+.preparation-card:hover,
+.persistence-card:hover,
+.validation-card:hover,
+.future-card:hover {
+    background: var(--bg-card-hover);
+    border-color: rgba(34, 211, 238, 0.35);
+    transform: translateY(-3px);
+}
+
+.card-index {
+    display: inline-block;
+    margin-bottom: 17px;
+    color: var(--cyan);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.overview-card h3,
+.problem-card h3,
+.classification-card h3,
+.preparation-card h3,
+.persistence-card h3,
+.future-card h3 {
+    margin-bottom: 10px;
+}
+
+.overview-card p,
+.problem-card p,
+.classification-card p,
+.preparation-card p,
+.persistence-card p,
+.future-card p,
+.validation-card p {
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   APPLICATION SCREENSHOT
+   ========================================= */
+
+.screenshot-frame {
+    max-width: 1000px;
+    margin: 42px auto 0;
+    padding: 12px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.screenshot-frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.image-caption {
+    margin: 14px auto 0;
+    color: var(--text-muted);
+    font-size: 12px;
+    text-align: center;
+}
+
+.interface-details {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin: 45px 0 32px;
+}
+
+.interface-details article {
+    padding-left: 18px;
+    border-left: 2px solid var(--cyan);
+}
+
+.interface-details h3 {
+    margin-bottom: 9px;
+    font-size: 15px;
+}
+
+.interface-details p {
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   ANALYSIS SECTION
+   ========================================= */
+
+.analysis-layout {
+    display: grid;
+    grid-template-columns: 1fr 0.95fr;
+    gap: 45px;
+    align-items: start;
+    margin-top: 45px;
+}
+
+.analysis-copy h3 {
+    margin: 25px 0 10px;
+    color: var(--text-main);
+}
+
+.analysis-copy h3:first-child {
+    margin-top: 0;
+}
+
+.analysis-copy p {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.detail-list {
+    padding-left: 21px;
+    margin-top: 13px;
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 2;
+}
+
+.detail-list li::marker {
+    color: var(--cyan);
+}
+
+.category-panel {
+    padding: 27px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+}
+
+.panel-label {
+    margin-bottom: 18px;
+    color: var(--cyan);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.category-item {
+    display: flex;
+    gap: 17px;
+    align-items: center;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.category-item:last-child {
+    border-bottom: none;
+}
+
+.category-item > span {
+    color: var(--cyan);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.category-item h4 {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.category-item p {
+    margin-top: 3px;
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+
+/* =========================================
+   READINESS SCORING
+   ========================================= */
+
+.scoring-layout {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 35px;
+    margin-top: 42px;
+    align-items: start;
+}
+
+.scoring-intro h3 {
+    margin-bottom: 14px;
+}
+
+.scoring-intro p {
+    margin-bottom: 13px;
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.score-breakdown {
+    padding: 25px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+}
+
+.score-row,
+.score-total {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 12px;
+}
+
+.score-row span,
+.score-total span {
+    color: var(--text-muted);
+}
+
+.score-row strong {
+    color: var(--text-main);
+    white-space: nowrap;
+}
+
+.score-total {
+    padding-top: 20px;
+    border-bottom: none;
+}
+
+.score-total strong {
+    color: var(--cyan);
+    font-size: 23px;
+}
+
+.confidence-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.confidence-card {
+    padding: 24px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.confidence-card h3 {
+    margin-bottom: 9px;
+}
+
+.confidence-card p {
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   ARCHITECTURE FLOW
+   ========================================= */
+
+.architecture-flow {
+    max-width: 790px;
+    margin: 45px auto 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.architecture-node {
+    width: 100%;
+    padding: 22px 25px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    text-align: center;
+    transition: border-color 0.2s ease;
+}
+
+.architecture-node:hover {
+    border-color: var(--cyan);
+}
+
+.step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 31px;
+    height: 31px;
+    margin-bottom: 11px;
+    color: var(--cyan);
+    background: rgba(34, 211, 238, 0.09);
+    border: 1px solid rgba(34, 211, 238, 0.24);
+    border-radius: 50%;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.architecture-node h3 {
+    margin-bottom: 5px;
+}
+
+.architecture-node p {
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+.architecture-connector {
+    width: 2px;
+    height: 28px;
+    background: linear-gradient(
+        to bottom,
+        var(--cyan),
+        var(--indigo)
+    );
+}
+
+
+/* =========================================
+   DEVELOPMENT WORKFLOW
+   ========================================= */
+
+.development-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 40px;
+}
+
+.development-card {
+    padding: 24px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.development-card h3 {
+    margin-bottom: 9px;
+}
+
+.development-card p {
+    color: var(--text-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.workspace-details {
+    margin-top: 30px;
+    padding: 27px;
+    background: rgba(34, 211, 238, 0.045);
+    border: 1px solid rgba(34, 211, 238, 0.18);
+    border-radius: 13px;
+}
+
+.workspace-details h3 {
+    margin-bottom: 13px;
+}
+
+.technical-note {
+    margin-top: 25px;
+    padding: 16px 19px;
+    color: var(--text-muted);
+    background: rgba(99, 102, 241, 0.07);
+    border-left: 3px solid var(--indigo);
+    border-radius: 5px;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   TECHNOLOGY STACK
+   ========================================= */
+
+.technology-groups {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 42px;
+}
+
+.technology-group {
+    padding: 26px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+}
+
+.technology-group h3 {
+    margin-bottom: 19px;
+    font-size: 15px;
+}
+
+.tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.tech span {
+    padding: 8px 12px;
+    color: var(--text-muted);
+    background: rgba(99, 102, 241, 0.09);
+    border: 1px solid rgba(99, 102, 241, 0.2);
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   LIMITATIONS
+   ========================================= */
+
+.validation-card h3 {
+    margin-bottom: 9px;
+}
+
+.limitations {
+    margin-top: 30px;
+    padding: 27px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+}
+
+.limitations h3 {
+    margin-bottom: 10px;
+}
+
+
+/* =========================================
+   PROJECT LINKS AND FOOTER
+   ========================================= */
+
+.project-links-section {
+    padding: 90px 0;
+    text-align: center;
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(99, 102, 241, 0.12),
+            transparent 65%
+        ),
+        var(--bg-main);
+}
+
+.project-links-section h2 {
+    margin: 0 auto;
+}
+
+.project-links-section .section-description {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.project-links-section .hero-buttons {
+    justify-content: center;
+}
+
+footer {
+    padding: 36px 0;
+    background: #060A13;
+    border-top: 1px solid var(--border);
+    text-align: center;
+}
+
+.footer-name {
+    margin-bottom: 6px;
+    color: var(--text-main);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+footer p:not(.footer-name) {
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+.back-to-top {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--cyan);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 850px) {
+    .nav-links {
+        gap: 14px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .analysis-layout,
+    .scoring-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .interface-details {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: min(91%, var(--container-width));
+    }
+
+    .hero {
+        min-height: auto;
+    }
+
+    .top-nav {
+        min-height: 68px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero-content {
+        padding-top: 85px;
+        padding-bottom: 75px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+        letter-spacing: -1.7px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    section {
+        padding: 70px 0;
+    }
+
+    section h2 {
+        font-size: 29px;
+    }
+
+    .section-description {
+        font-size: 13px;
+    }
+
+    .overview-grid,
+    .problem-grid,
+    .classification-grid,
+    .preparation-grid,
+    .persistence-grid,
+    .validation-grid,
+    .future-grid,
+    .development-grid,
+    .technology-groups,
+    .confidence-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .interface-details {
+        grid-template-columns: 1fr;
+    }
+
+    .screenshot-frame {
+        padding: 6px;
+        border-radius: 10px;
+    }
+
+    .category-panel,
+    .score-breakdown,
+    .workspace-details,
+    .limitations {
+        padding: 19px;
+    }
+
+    .score-row,
+    .score-total {
+        font-size: 11px;
+    }
+
+    .architecture-node {
+        padding: 19px 15px;
+    }
+
+    .project-links-section {
+        padding: 70px 0;
+    }
+
+    footer {
+        padding: 30px 0;
+    }
+}
