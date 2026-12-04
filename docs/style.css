@@ -913,9 +913,9 @@ footer p:not(.footer-name) {
 /* Compact project disclaimer */
 
 .project-disclaimer {
-    max-width: 680px;
-    margin-bottom: 30px;
-    padding: 13px 17px;
+    max-width: 880px;
+    margin-bottom: 24px;
+    padding: 15px 20px;
     background: rgba(17, 29, 49, 0.75);
     border: 1px solid rgba(34, 211, 238, 0.22);
     border-left: 3px solid #22D3EE;
@@ -924,7 +924,7 @@ footer p:not(.footer-name) {
 
 .project-disclaimer span {
     display: block;
-    margin-bottom: 4px;
+    margin-bottom: 5px;
     color: #22D3EE;
     font-size: 10px;
     font-weight: 700;
@@ -932,8 +932,8 @@ footer p:not(.footer-name) {
 }
 
 .project-disclaimer p {
-    max-width: 640px;
+    max-width: 820px;
     color: #A5B4CC;
-    font-size: 11px;
+    font-size: 12px;
     line-height: 1.7;
 }
